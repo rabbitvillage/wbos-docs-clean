@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "sample-proposal",
+    "title": "示範企劃書｜社區咖啡外送試營運",
+    "date": "2026-11-22",
+    "recipient": "示範客戶",
+    "type": "proposal",
+    "language": "繁體中文",
+    "template": false,
+    "summary": "虛構的示範文件，展示長篇版面、目錄、註解與發佈功能。"
+  },
+  {
+    "slug": "quote-template",
+    "title": "報價單範本",
+    "date": "2026-11-22",
+    "recipient": "範本",
+    "type": "quote",
+    "language": "繁體中文",
+    "template": true,
+    "summary": "可複製的空白報價單，含明細、小計、備註與有效期限。非正式報價。"
+  }
+]

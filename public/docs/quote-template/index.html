@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#172421">
+  <title>報價單範本 · 文件室</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23172421'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='15' font-family='sans-serif' fill='%23f4efe6'%3E文%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/login.css">
+  <link rel="stylesheet" href="/assets/portal.css">
+  <link rel="stylesheet" href="/assets/comments.css">
+  <link rel="stylesheet" href="doc.css">
+</head>
+<body>
+  <a class="skip" href="#sheet">跳至報價單</a>
+  <header class="topbar">
+    <a class="brand" href="/">文件室</a>
+    <nav>
+      <a href="/">全部文件</a>
+      <a href="/logout">登出</a>
+    </nav>
+  </header>
+  <div id="publish-bar" class="doc-publish no-print" lang="zh-Hant" data-slug="quote-template" hidden></div>
+  <div class="doc-meta">
+    <span class="tag tag-quote">報價單</span>
+    <span class="tag tag-template">範本</span>
+    <time datetime="2026-11-22">2026-11-22</time>
+    <span>對象：範本</span>
+    <span>語言：繁體中文</span>
+  </div>
+
+  <section class="guide no-print">
+    <h1>怎麼用這份範本</h1>
+    <p>這是空白報價單，供之後改成正式報價。印章「範本」會跟著印出，避免被當成已開立的報價。</p>
+    <ol>
+      <li>複製整個 <code>public/docs/quote-template</code> 目錄，改成新的 slug（小寫英文與連字號）。</li>
+      <li>在 <code>public/manifest.json</code> 加一筆：填 title、date、recipient、type 設為 <code>quote</code>、language，並把 <code>template</code> 設為 <code>false</code>。</li>
+      <li>改寫單號、開立日期、有效期限、對象、開立方與明細。金額 = 數量 × 單價；小計是各列金額合計；合計預設等於小計。</li>
+      <li>正式送出前刪除這段說明，以及報價單上的範本印章。</li>
+    </ol>
+    <p>填寫示例（數字只示範算法，不要留在正式報價上）：項目寫「顧問服務（示例）」，數量 2，單價 1,000，金額 2,000。若只有這一列，小計與合計都是 2,000。有效期限可寫成 2026-12-22。幣別請自行註明。</p>
+  </section>
+
+  <div class="sheet-wrap" id="sheet">
+    <article class="sheet" aria-label="報價單範本">
+      <div class="sheet-inner">
+        <!-- 正式報價請刪除 .seal -->
+        <header class="sheet-head">
+          <div>
+            <h1>報價單</h1>
+          </div>
+          <div class="seal" aria-hidden="true">範本</div>
+        </header>
+
+        <div class="fields">
+          <div class="field"><span class="field-label">報價單號</span><span class="field-line"></span></div>
+          <div class="field"><span class="field-label">開立日期</span><span class="field-line"></span></div>
+          <div class="field"><span class="field-label">有效期限</span><span class="field-line"></span></div>
+          <div class="field"><span class="field-label">幣別</span><span class="field-line"></span></div>
+          <div class="field"><span class="field-label">對象</span><span class="field-line"></span></div>
+          <div class="field"><span class="field-label">開立方</span><span class="field-line"></span></div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>項次</th>
+                <th>項目</th>
+                <th>說明</th>
+                <th>數量</th>
+                <th>單價</th>
+                <th>金額</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="blank">1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+              <tr><td class="blank">2</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+              <tr><td class="blank">3</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+              <tr><td class="blank">4</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+              <tr><td class="blank">5</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+              <tr><td class="blank">6</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="totals">
+          <div><strong>小計</strong><span class="field-line"></span></div>
+          <div><strong>合計</strong><span class="field-line"></span></div>
+        </div>
+        <p class="sheet-hint">明細金額 = 數量 × 單價。小計為各列金額合計。合計預設等於小計。</p>
+
+        <section class="notes">
+          <h2>備註</h2>
+          <ol>
+            <li>本報價自開立日起至有效期限當日止有效；逾期需重新確認後才成立。</li>
+          </ol>
+          <div class="rule"></div>
+          <div class="rule"></div>
+          <div class="rule"></div>
+        </section>
+        <p class="sheet-foot">本頁為報價單範本，並非已開立的報價。</p>
+      </div>
+    </article>
+  </div>
+  <script src="/assets/publish.js" defer></script>
+  <script src="/assets/comments.js" defer></script>
+  <script src="/assets/guard.js" defer></script>
+</body>
+</html>

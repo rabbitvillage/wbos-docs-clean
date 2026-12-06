@@ -1,0 +1,15 @@
+name = "wbos-docs"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "public"
+
+# SITE_PASSWORD is a secret. Do not put it in this file.
+# Local: .dev.vars
+# Production: wrangler pages secret put SITE_PASSWORD --project-name wbos-docs --env production
+
+# Published slugs, and review comments under the key prefix comments:<slug>.
+# The binding name must stay PUBLISHED. Local `wrangler pages dev` uses this
+# binding against wrangler's local KV store (.wrangler/state).
+[[kv_namespaces]]
+binding = "PUBLISHED"
+id = "YOUR_KV_NAMESPACE_ID_HERE"
+preview_id = "YOUR_KV_PREVIEW_NAMESPACE_ID_HERE"

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#172421">
+  <title>文件室 · 報價單與企劃書</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23172421'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='15' font-family='sans-serif' fill='%23f4efe6'%3E文%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/login.css">
+  <link rel="stylesheet" href="/assets/portal.css">
+</head>
+<body>
+  <a class="skip" href="#catalog">跳至文件目錄</a>
+  <header class="topbar">
+    <a class="brand" href="/">文件室</a>
+    <nav>
+      <a href="/" aria-current="page">全部文件</a>
+      <a href="/logout">登出</a>
+    </nav>
+  </header>
+  <main class="wrap" id="catalog">
+    <header class="mast">
+      <p class="eyebrow">DOCS</p>
+      <h1>文件室</h1>
+      <p class="deck">報價單與企劃書的私人目錄。可依時間或對象瀏覽，並依類型篩選。每份文件維持原本的語言。</p>
+    </header>
+    <div class="toolbar">
+      <div class="control">
+        <span class="control-label" id="view-label">檢視</span>
+        <div class="segment" role="group" aria-labelledby="view-label">
+          <button type="button" data-view="time" aria-pressed="true">依時間</button>
+          <button type="button" data-view="recipient" aria-pressed="false">依對象</button>
+        </div>
+      </div>
+      <div class="control">
+        <span class="control-label" id="type-label">類型</span>
+        <div class="segment" role="group" aria-labelledby="type-label">
+          <button type="button" data-type="all" aria-pressed="true">全部</button>
+          <button type="button" data-type="quote" aria-pressed="false">報價單</button>
+          <button type="button" data-type="proposal" aria-pressed="false">企劃書</button>
+        </div>
+      </div>
+    </div>
+    <p id="count" class="count"></p>
+    <p id="status" class="status">正在讀取文件目錄…</p>
+    <div id="groups"></div>
+    <noscript>
+      <p class="status is-error">瀏覽器停用了 JavaScript，無法依時間或對象整理目錄。請改用可以執行 JavaScript 的瀏覽器。</p>
+    </noscript>
+    <p class="colophon">工作階段約可維持 7 天。登出後，直接開啟文件網址也會先要求密碼。</p>
+  </main>
+  <script src="/assets/publish.js" defer></script>
+  <script src="/assets/portal.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "wbos-docs",
+  "private": true,
+  "description": "Password-protected portal for quotes and business proposals.",
+  "scripts": {
+    "dev": "wrangler pages dev public --ip 0.0.0.0 --port 43219 --show-interactive-dev-session false",
+    "deploy": "wrangler pages deploy public --project-name wbos-docs"
+  },
+  "devDependencies": {
+    "wrangler": "4.166.0"
+  }
+}
